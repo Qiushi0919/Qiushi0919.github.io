@@ -57,8 +57,8 @@ PROJECT_PAGES = json.loads((SOURCE / 'project-pages.json').read_text())
 COMPETITION_TEAMS = json.loads((SOURCE / 'competition-teams.json').read_text())
 VERIFICATION = json.loads((SOURCE / 'search-verification.json').read_text()) if (SOURCE / 'search-verification.json').exists() else {}
 GITHUB_PROJECT_SITES = json.loads((SOURCE / 'github-project-sites.json').read_text())
-PORTRAIT_PATH = 'assets/contact/profile-photo.jpg'
-PORTRAIT_VERSION = hashlib.sha256((SOURCE / 'contact/profile-photo.jpg').read_bytes()).hexdigest()[:12]
+PORTRAIT_PATH = 'assets/contact/profile-photo.png'
+PORTRAIT_VERSION = hashlib.sha256((SOURCE / 'contact/profile-photo.png').read_bytes()).hexdigest()[:12]
 PREVIEW_VIDEOS = json.loads((SOURCE / 'preview-videos.json').read_text())
 
 
