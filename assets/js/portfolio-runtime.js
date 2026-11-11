@@ -171,7 +171,7 @@
           const href = trigger.href;
           const url = new URL(href);
           const kind = url.protocol === 'mailto:' ? 'email' : url.hostname === 'github.com' ? 'github' :
-            url.hostname === 'scholar.google.com' ? 'scholar' : url.pathname.replace(/\/$/, '') === '/cv' ? 'cv' : 'website';
+            url.hostname === 'scholar.google.com' ? 'scholar' : url.hostname === 'orcid.org' ? 'orcid' : url.pathname.replace(/\/$/, '') === '/cv' ? 'cv' : 'website';
           qr.hidden = true;
           preview.hidden = false;
           cv.hidden = kind !== 'cv';
@@ -184,6 +184,7 @@
             github: ['GitHub', text('GitHub 个人主页', 'GitHub profile'), 'Qiushi0919', 'Intelligent Electromagnetic Wave Manipulation · Trustworthy AI · Wireless Communication Systems', text('前往 GitHub', 'Visit GitHub')],
             email: [text('邮箱', 'Email'), text('邮箱联系方式', 'Email contact'), url.pathname, text('科研交流与项目联系', 'Research and project enquiries'), text('写邮件', 'Write an email')],
             scholar: ['Google Scholar', text('学术个人主页', 'Academic profile'), '谢秋实 / Qiushi Xie', text('科研论文与预印本', 'Research papers and preprints'), text('前往学术主页', 'Visit Google Scholar')],
+            orcid: ['ORCID', text('研究者档案', 'Researcher profile'), '谢秋实 / Qiushi Xie', url.pathname.slice(1), text('前往 ORCID', 'Visit ORCID')],
             cv: [text('个人简历', 'Curriculum Vitae'), 'PDF', '谢秋实 / Qiushi Xie', text('教育经历、科研论文与竞赛项目', 'Education, research papers and competition projects'), text('打开简历', 'Open CV')],
             website: [text(url.hostname === 'qiushi0919.cn' ? '中文个人网站' : '英文个人网站', url.hostname === 'qiushi0919.cn' ? 'Chinese website' : 'English website'), text('个人主页', 'Personal homepage'), url.hostname, text('科研论文、竞赛项目与个人作品', 'Research papers, competition projects and personal work'), text('前往网站', 'Visit website')]
           }[kind];
